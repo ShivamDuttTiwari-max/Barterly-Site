@@ -1,0 +1,91 @@
+﻿<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Delete your account · Barterly</title>
+  <meta name="description" content="Delete your Barterly account and data.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23E8336D'/%3E%3Ctext x='32' y='45' font-family='Arial,sans-serif' font-size='38' font-weight='700' fill='white' text-anchor='middle'%3EB%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html"><span class="logo" aria-hidden="true">B</span>Barterly</a>
+      <nav class="nav" aria-label="Main">
+        <a href="terms.html">Terms</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="safety.html">Safety</a>
+        <a href="delete-account.html" aria-current="page">Delete account</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+<h1>Delete your Barterly account</h1>
+<p class="lead">You can delete your account and data at any time. It's permanent and can't be undone.</p>
+
+<h2>Option 1: In the app (quickest)</h2>
+<p>Open Barterly, go to <strong>Profile → Delete account</strong>, type DELETE and confirm.</p>
+
+<h2>Option 2: Here on the web</h2>
+<p>Sign in with the email and password you use for Barterly. You'll see exactly what will be deleted before anything happens.</p>
+
+<noscript><p class="msg error">This form needs JavaScript. Please turn it on, or use Option 3 below.</p></noscript>
+
+<section id="step-signin" aria-labelledby="signin-title">
+  <h3 id="signin-title">Sign in</h3>
+  <form id="signin-form" novalidate>
+    <label>Email
+      <input type="email" id="email" autocomplete="email" required>
+    </label>
+    <label>Password
+      <input type="password" id="password" autocomplete="current-password" required>
+    </label>
+    <div id="signin-msg" class="msg" role="alert" hidden></div>
+    <button type="submit" class="btn-primary" id="signin-btn">Sign in</button>
+  </form>
+</section>
+
+<section id="step-confirm" aria-labelledby="confirm-title" hidden>
+  <h3 id="confirm-title">Delete the account for <span id="who"></span>?</h3>
+  <div class="box">
+    <p><strong>Deleted straight away:</strong> your login, profile, photo and city; all your listings and their photos; messages you sent; ratings other people gave you; your block list.</p>
+    <p><strong>Kept without your name:</strong> offers you were part of stay in the other person's history as "Deleted user"; ratings you gave and reports you made stay without your name. Open offers are cancelled.</p>
+  </div>
+  <form id="delete-form" novalidate>
+    <label>Type DELETE to confirm
+      <input type="text" id="confirm-text" autocomplete="off" autocapitalize="characters" spellcheck="false">
+    </label>
+    <div id="delete-msg" class="msg" role="alert" hidden></div>
+    <button type="submit" class="btn-danger" id="delete-btn">Delete my account permanently</button>
+    <button type="button" class="btn-ghost" id="cancel-btn">Cancel and sign out</button>
+  </form>
+</section>
+
+<section id="step-done" hidden>
+  <div class="msg ok" role="status">
+    <strong>Your account has been deleted.</strong> Your listings, photos and messages are gone. Thanks for trying Barterly.
+  </div>
+</section>
+
+<h2>Option 3: Ask us by email</h2>
+<p>If you signed up with <strong>Continue with Google</strong>, forgot your password, or can't use the form above, email us from the address on your account and we'll delete it for you.</p>
+<p><a class="email-request" href="mailto:shivamdutt5588@gmail.com?subject=Delete%20my%20Barterly%20account&amp;body=Please%20delete%20my%20Barterly%20account%20and%20all%20its%20data.%0A%0AThe%20email%20address%20on%20my%20account%20is%3A%20">Email shivamdutt5588@gmail.com</a></p>
+<p>We'll reply to confirm it's your account, then delete it within 7 days. What's deleted and kept is the same as above, and is explained in full in our <a href="privacy.html#delete">Privacy Policy</a>.</p>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.117.2/dist/umd/supabase.js"></script>
+<script src="config.js"></script>
+<script src="delete-account.js"></script>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 Barterly</span>
+      <a href="terms.html">Terms</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="safety.html">Safety</a>
+      <a href="delete-account.html">Delete account</a>
+      <a href="mailto:shivamdutt5588@gmail.com">shivamdutt5588@gmail.com</a>
+    </div>
+  </footer>
+</body>
+</html>
